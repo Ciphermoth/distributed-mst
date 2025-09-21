@@ -13,10 +13,6 @@ public class Registry {
         initiateConnectionAndMaxConnectionTime();
     }
 
-    /**
-     * Accepts up to 15 client connections, sends a welcome message,
-     * and enforces a maximum connection time before closing.
-     */
     private void initiateConnectionAndMaxConnectionTime() throws IOException {
         // Accept up to 15 client connections
         for (int i = 0; i < 15; i++) {
@@ -55,7 +51,7 @@ public class Registry {
 
     public static void main(String[] args) {
         try {
-            new Registry(5008);
+            new Registry(5012);
         } catch (IOException e) {
             e.printStackTrace();
         }

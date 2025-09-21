@@ -8,7 +8,7 @@ package cs455.mstoverlay;
 	public class TestServerClient {
 	    public static void main(String[] args) {
 	        String host = "localhost"; // or your server's IP
-	        int port = 5008;           
+	        int port = 5011;           
 
 	        try (
 	            Socket socket = new Socket(host, port);
